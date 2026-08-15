@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Crazy Dashboard</title>
+
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+    <div class="background"></div>
+    <div class="glow glow1"></div>
+    <div class="glow glow2"></div>
+
+    <nav class="navbar">
+
+        <div class="brand">
+            <div class="brand-icon">🤪</div>
+
+            <div>
+                <div class="brand-title">CRAZY</div>
+                <div class="brand-subtitle">DASHBOARD</div>
+            </div>
+        </div>
+
+        <div class="nav-links">
+
+            <a href="#dashboard" class="nav-link active">
+                ⌂ Dashboard
+            </a>
+
+            <a href="#customize" class="nav-link">
+                🎨 Customize
+            </a>
+
+            <a href="#bot" class="nav-link">
+                🤖 Bot
+            </a>
+
+            <a href="#music" class="nav-link">
+                🎵 Music
+            </a>
+
+            <a href="#commands" class="nav-link">
+                ⚡ Commands
+            </a>
+
+        </div>
+
+        <div class="online-dot">
+            <span></span>
+            ONLINE
+        </div>
+
+    </nav>
+
+
+    <main>
+
+        <!-- DASHBOARD -->
+
+        <section id="dashboard" class="page">
+
+            <div class="hero">
+
+                <div>
+
+                    <div class="eyebrow">
+                        SYSTEM ONLINE
+                    </div>
+
+                    <h1>
+                        WELCOME <span>BACK</span>
+                    </h1>
+
+                    <p>
+                        Manage your chaotic Discord bot from one place.
+                    </p>
+
+                </div>
+
+                <div class="hero-status">
+
+                    <div class="status-circle">
+                        🤪
+                    </div>
+
+                    <div>
+                        <strong>CRAZY IS ONLINE</strong>
+                        <small>System operational</small>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="cards">
+
+                <div class="stat-card">
+
+                    <div class="stat-icon">🤪</div>
+
+                    <div>
+                        <small>BOT</small>
+                        <h3 id="botNameCard">Crazy</h3>
+                    </div>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <div class="stat-icon">⚡</div>
+
+                    <div>
+                        <small>STATUS</small>
+                        <h3 id="statusCard">Online</h3>
+                    </div>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <div class="stat-icon">⏱</div>
+
+                    <div>
+                        <small>UPTIME</small>
+                        <h3 id="uptime">0s</h3>
+                    </div>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <div class="stat-icon">🟢</div>
+
+                    <div>
+                        <small>SYSTEM</small>
+                        <h3>Healthy</h3>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="grid">
+
+                <div class="panel">
+
+                    <div class="panel-header">
+                        <div>
+                            <span class="section-label">
+                                SYSTEM
+                            </span>
+
+                            <h2>System Status</h2>
+                        </div>
+
+                        <span class="badge">
+                            ● Operational
+                        </span>
+                    </div>
+
+
+                    <div class="status-list">
+
+                        <div>
+                            <span>Dashboard</span>
+                            <b>ONLINE</b>
+                        </div>
+
+                        <div>
+                            <span>API</span>
+                            <b>ONLINE</b>
+                        </div>
+
+                        <div>
+                            <span>Discord Bot</span>
+                            <b>ONLINE</b>
+                        </div>
+
+                        <div>
+                            <span>Music System</span>
+                            <b>READY</b>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="panel">
+
+                    <div class="panel-header">
+
+                        <div>
+                            <span class="section-label">
+                                ABOUT
+                            </span>
+
+                            <h2 id="aboutName">
+                                Crazy
+                            </h2>
+                        </div>
+
+                        <div class="big-emoji">
+                            🤪
+                        </div>
+
+                    </div>
+
+                    <p id="aboutDescription">
+                        Crazy is a chaotic Discord bot with AI,
+                        music, moderation and a customizable dashboard.
+                    </p>
+
+                    <div class="creator">
+                        CREATED BY
+                        <strong>Crazy_yo1</strong>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CUSTOMIZE -->
+
+        <section id="customize" class="page">
+
+            <div class="section-heading">
+
+                <span class="section-label">
+                    CONTROL PANEL
+                </span>
+
+                <h1>Customize Crazy</h1>
+
+                <p>
+                    Change how your dashboard looks and behaves.
+                </p>
+
+            </div>
+
+
+            <div class="custom-grid">
+
+                <div class="panel">
+
+                    <h2>General</h2>
+
+                    <label>
+                        Bot Name
+
+                        <input
+                            id="botNameInput"
+                            type="text"
+                            value="Crazy"
+                        >
+                    </label>
+
+
+                    <label>
+                        Status
+
+                        <input
+                            id="statusInput"
+                            type="text"
+                            value="Online"
+                        >
+                    </label>
+
+
+                    <label>
+                        Prefix
+
+                        <input
+                            id="prefixInput"
+                            type="text"
+                            value="crazy"
+                        >
+                    </label>
+
+
+                    <label>
+                        Description
+
+                        <textarea id="descriptionInput">Your chaotic Discord AI bot.</textarea>
+                    </label>
+
+                </div>
+
+
+                <div class="panel">
+
+                    <h2>Colors</h2>
+
+                    <label>
+                        Main Color
+
+                        <div class="color-row">
+                            <input
+                                id="mainColor"
+                                type="color"
+                                value="#ff2020"
+                            >
+
+                            <span id="mainColorText">
+                                #ff2020
+                            </span>
+                        </div>
+
+                    </label>
+
+
+                    <label>
+                        Secondary Color
+
+                        <div class="color-row">
+                            <input
+                                id="secondaryColor"
+                                type="color"
+                                value="#ff4d4d"
+                            >
+
+                            <span id="secondaryColorText">
+                                #ff4d4d
+                            </span>
+                        </div>
+
+                    </label>
+
+
+                    <label>
+                        Background
+
+                        <div class="color-row">
+                            <input
+                                id="backgroundColor"
+                                type="color"
+                                value="#070707"
+                            >
+
+                            <span id="backgroundColorText">
+                                #070707
+                            </span>
+
+                        </div>
+
+                    </label>
+
+                </div>
+
+            </div>
+
+
+            <div class="preview panel">
+
+                <div class="preview-label">
+                    LIVE PREVIEW
+                </div>
+
+                <div class="preview-box">
+
+                    <div class="preview-avatar">
+                        🤪
+                    </div>
+
+                    <div>
+                        <h2 id="previewName">
+                            Crazy Bot Dashboard
+                        </h2>
+
+                        <p id="previewDescription">
+                            Your chaotic Discord AI bot.
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="button-row">
+
+                <button
+                    id="saveButton"
+                    class="button primary"
+                >
+                    💾 Save Changes
+                </button>
+
+                <button
+                    id="resetButton"
+                    class="button"
+                >
+                    Reset to Default
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- BOT -->
+
+        <section id="bot" class="page">
+
+            <div class="section-heading">
+
+                <span class="section-label">
+                    BOT CONTROL
+                </span>
+
+                <h1>Bot Settings</h1>
+
+                <p>
+                    Information about Crazy.
+                </p>
+
+            </div>
+
+
+            <div class="cards">
+
+                <div class="feature-card">
+
+                    <span>🤖</span>
+
+                    <small>BOT</small>
+
+                    <h2 id="botSettingsName">
+                        Crazy
+                    </h2>
+
+                    <p>
+                        Your chaotic Discord AI bot.
+                    </p>
+
+                </div>
+
+
+                <div class="feature-card">
+
+                    <span>🟢</span>
+
+                    <small>STATUS</small>
+
+                    <h2 id="botSettingsStatus">
+                        Online
+                    </h2>
+
+                    <p>
+                        Everything is operational.
+                    </p>
+
+                </div>
+
+
+                <div class="feature-card">
+
+                    <span>⚙️</span>
+
+                    <small>RUNTIME</small>
+
+                    <h2>Node.js</h2>
+
+                    <p>
+                        Discord bot runtime.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- MUSIC -->
+
+        <section id="music" class="page">
+
+            <div class="section-heading">
+
+                <span class="section-label">
+                    AUDIO SYSTEM
+                </span>
+
+                <h1>Music</h1>
+
+                <p>
+                    Control Crazy's music system.
+                </p>
+
+            </div>
+
+
+            <div class="music-card panel">
+
+                <div class="music-icon">
+                    🎵
+                </div>
+
+                <div>
+
+                    <span class="section-label">
+                        NOW PLAYING
+                    </span>
+
+                    <h2>
+                        Crazy Music System
+                    </h2>
+
+                    <p>
+                        Use <code>crazy play &lt;song&gt;</code>
+                        in Discord.
+                    </p>
+
+                </div>
+
+                <div class="music-status">
+                    ● READY
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- COMMANDS -->
+
+        <section id="commands" class="page">
+
+            <div class="section-heading">
+
+                <span class="section-label">
+                    BOT COMMANDS
+                </span>
+
+                <h1>Commands</h1>
+
+                <p>
+                    Crazy's command system.
+                </p>
+
+            </div>
+
+
+            <div class="command-grid">
+
+                <div class="command">
+                    <b>🤖 crazy help</b>
+                    <span>Show commands</span>
+                </div>
+
+                <div class="command">
+                    <b>🎵 crazy play</b>
+                    <span>Play music</span>
+                </div>
+
+                <div class="command">
+                    <b>💀 crazy roast</b>
+                    <span>Roast someone</span>
+                </div>
+
+                <div class="command">
+                    <b>💘 crazy rizz</b>
+                    <span>Get rizz</span>
+                </div>
+
+                <div class="command">
+                    <b>🛡 crazy ban</b>
+                    <span>Ban a member</span>
+                </div>
+
+                <div class="command">
+                    <b>⚡ crazy ping</b>
+                    <span>Check latency</span>
+                </div>
+
+                <div class="command">
+                    <b>🎲 crazy dice</b>
+                    <span>Roll a dice</span>
+                </div>
+
+                <div class="command">
+                    <b>🔗 !invite</b>
+                    <span>Get the bot invite</span>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+
+        <div>
+            🤪 <strong>CRAZY</strong>
+        </div>
+
+        <div>
+            Created by <strong>Crazy_yo1</strong>
+        </div>
+
+    </footer>
+
+
+    <div id="toast" class="toast">
+        Saved!
+    </div>
+
+
+    <script src="./script.js"></script>
+
+</body>
+</html>
